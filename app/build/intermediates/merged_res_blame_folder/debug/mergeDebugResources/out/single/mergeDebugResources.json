@@ -1,0 +1,86 @@
+[
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.moviles.app-debug-45:/drawable_swap.xml.flat",
+        "source": "com.example.moviles.app-main-47:/drawable/swap.xml"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.moviles.app-debug-45:/drawable_update.xml.flat",
+        "source": "com.example.moviles.app-main-47:/drawable/update.xml"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.moviles.app-debug-45:/drawable_squares.xml.flat",
+        "source": "com.example.moviles.app-main-47:/drawable/squares.xml"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.moviles.app-debug-45:/drawable_menu.xml.flat",
+        "source": "com.example.moviles.app-main-47:/drawable/menu.xml"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.moviles.app-debug-45:/drawable_returnicon.xml.flat",
+        "source": "com.example.moviles.app-main-47:/drawable/returnicon.xml"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-debug-45:/xml_backup_rules.xml.flat",
+        "source": "/Users/ivanalejandrodeleonramirez/.gradle/daemon/8.13/com.example.moviles.app-main-47:/xml/backup_rules.xml"
+    }
+]
